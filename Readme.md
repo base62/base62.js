@@ -1,5 +1,5 @@
 # Base62.js
-[![npm version](https://badge.fury.io/js/base62.svg)](https://badge.fury.io/js/base62)
+[![npm version](https://badge.fury.io/js/base62.svg)](https://badge.fury.io/js/base62) [![ARL check](https://arlcoin.io/api/v1/verifications/0x3d6a5302848d28e55028c3d91e2d7da3fee283088432846665bff47e00425cd8/badge.svg)](https://arlcoin.io/verify/?id=0x3d6a5302848d28e55028c3d91e2d7da3fee283088432846665bff47e00425cd8)
 [![CI](https://github.com/base62/base62.js/actions/workflows/ci.yml/badge.svg)](https://github.com/base62/base62.js/actions/workflows/ci.yml)
 [![npm downloads](https://img.shields.io/npm/dm/base62.svg)](https://www.npmjs.com/package/base62)
 [![license](https://img.shields.io/npm/l/base62.svg)](https://github.com/base62/base62.js/blob/main/LICENSE)
